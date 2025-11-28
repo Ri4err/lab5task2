@@ -1,0 +1,182 @@
+.fonth1
+{
+    font-size: 30px;             
+    background-color: #ffd146;  
+    border-radius: 10px;         
+    padding: 10px 20px;             
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3); 
+    text-align: center;        
+}
+
+.fonth2
+{
+    padding: 10px 20px; 
+    box-sizing: border-box;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3); 
+     border-radius: 10px;    
+}
+
+.pic
+{
+    margin-right: 100px;
+    margin-left: 5px;
+    width:380px;
+    height: 320px;
+    float:right;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     padding: 10px 20px;
+}
+
+.firstpage
+{
+    background-image: url('background.jpg'); /* путь к вашей картинке */
+    background-repeat: no-repeat;            /* картинка не повторяется */
+    background-size: cover;                  /* растянуть на весь экран */
+    background-position: center;             /* центрирование картинки */
+}
+
+.fonth3 {
+    font-size: 30px;             
+    background-color: #ffd146;   
+    border-radius: 10px;         
+    padding: 10px 20px;             
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3); 
+    width: 100%;                 
+    margin-top: 20px;            
+    box-sizing: border-box;      
+    
+    display: flex;               /* включаем Flexbox */
+    justify-content: space-between; /* кнопка слева, текст справа */
+    align-items: center;         /* выравнивание по вертикали */
+}
+
+.fonth3 .button {
+    padding: 10px 20px;
+    background-color: #ff8c00;  /* оранжевая кнопка */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-left: 70px;
+}
+
+.fonth3 .slogan {
+    font-size: 28px;
+    text-align: right;
+    margin-right: 20px;
+}
+
+.fonth3 .button:hover {
+    transform: scale(1.08);      /* лёгкое увеличение */
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+}
+
+body {
+    opacity: 0;                      /* сначала невидим */
+    transform: translateY(50px);     /* сдвинут вниз */
+    animation: fadeInUp 1s ease-out forwards; /* применяем анимацию */
+}
+
+/* 🔁 Ключевые кадры анимации */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px); /* начало: низ и прозрачный */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    /* конец: на месте и видимый */
+    }
+}
+
+.secondpage
+{
+    background-color: lightblue;
+}
+
+
+.container 
+{
+    width: 1140px; /* можно поставить 1200, 1320 или 1440 */
+    margin: 0 auto;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: space-between;  /* Равные промежутки */
+    align-items: stretch;            /* Все карточки одинаковой высоты */
+    gap: 30px;                       /* Отступы между карточками */
+    margin-top: 40px;
+}
+
+.card 
+{
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    width: 320px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.reveal 
+{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal.active 
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Анимация при наведении */
+.card:hover 
+{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+}
+.card-img img {
+    width: 100%;
+    height: 230px;                   /* Фиксированная высота изображения */
+    object-fit: cover;               /* Картинка обрезается красиво */
+    background: #eee;
+}
+
+.card-text {
+    padding: 25px;
+    text-align: center;
+}
+
+.card-text h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card-text p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.card button {
+    margin: 0 auto 25px auto;
+    padding: 10px 25px;
+    background: #1e56ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
